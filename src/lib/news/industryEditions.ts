@@ -2,6 +2,59 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "window-reveal-insulation-space",
+    "title": "A warmer home starts with the space at the window reveal",
+    "excerpt": "At a narrow window reveal, compare the space left for the full insulation system. A sample of the insulation alone cannot tell you whether the window will open.",
+    "seoTitle": "A warmer home starts with the space at the window reveal",
+    "seoDescription": "At a narrow window reveal, compare the space left for the full insulation system. A sample of the insulation alone cannot tell you whether the window will open.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-13T10:15:00+08:00",
+    "updatedAt": "2026-12-13T10:15:00+08:00",
+    "id": "e5dde0cf-ad7d-5c7a-adc7-ccafce950258",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>Derby City Council reported on 4 December that its allocation for the Warm Homes Local Grant programme had risen to £1.2 million. The additional funding will support insulation and other energy improvements. For firms surveying existing homes, the difficult detail may occupy only a few centimetres beside the frame.</p><h2>Which measurement should go on the drawing?</h2><p>Take a window where the distance from the wall to a moving hinge varies from top to bottom. A survey photograph taken at the centre may suggest ample room. The limiting dimension could be a narrow point just above the sill.</p><p>We would mark that point on a section drawing and list every proposed layer. In an illustrative 18 mm space, allowing 7 mm for the other layers leaves 11 mm before tolerances. That arithmetic sets an initial space limit. It cannot determine thermal performance or approve a construction detail.</p><h2>What evidence should accompany the material sample?</h2><p>When comparing Cowin Materials <a href=\"/products/aerogel-blankets-felts-mats\"><strong>aerogel blankets, felts and mats</strong></a>, request the declared thickness and thermal data for the exact grade, the test conditions and information about the intended assembly. A figure from a different grade can make a thin solution look more attractive than the available evidence supports.</p><p>Ask the responsible building professional to review moisture behaviour, the junction detail and applicable project requirements. The Derby announcement describes a funding programme and makes no recommendation about a particular insulation product.</p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Building Insulation",
+    "tags": [
+      "Aerogel blanket",
+      "Window reveals"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/window-reveal-insulation-space",
+    "primaryKeyword": "window reveal insulation",
+    "secondaryKeywords": [
+      "aerogel blanket thickness"
+    ],
+    "geoSummary": "At a narrow window reveal, compare the space left for the full insulation system. A sample of the insulation alone cannot tell you whether the window will open.",
+    "keyTakeaways": [
+      "Check clearance at the hinge and at the sill.",
+      "Review thermal information for the proposed grade and build-up."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "Derby secures extra funding to make more homes warmer - Derby City Council",
+      "publisher": "Derby City Council",
+      "url": "https://derby.gov.uk/news/2026/december/extra-funding-for-warmer-homes/",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "fetchedAt": "2026-12-13T10:15:00+08:00",
+      "language": "en",
+      "canonicalUrl": "https://derby.gov.uk/news/2026/december/extra-funding-for-warmer-homes/",
+      "fingerprint": "d2bf57f0a088f06f337c36da60958beae1cc8cf8c1453b8f8506f016ba332d1f"
+    },
+    "image": {
+      "url": "/editorial/window-reveal-insulation-space.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/window-reveal-insulation-space.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/window-reveal-insulation-space.webp",
+      "alt": "A fibrous insulation sample beside a window frame section and measuring rule",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "69bf6f38f1fd68e64e31ad1e9bfb6d9ae3ded5c611df81329c02ecb3374496a7",
+      "fetchedAt": "2026-12-13T10:15:00+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "autumn-rain-masonry-water-repellent",
     "title": "Autumn rainfall figures and a better masonry water repellent trial",
     "excerpt": "Choose the test patch on the elevation where the problem occurs. A national rainfall average tells a contractor little about one exposed section of brickwork.",
