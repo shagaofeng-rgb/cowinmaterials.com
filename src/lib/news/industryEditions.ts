@@ -2,6 +2,59 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "roof-terrace-waterproofing-parapet-scope",
+    "title": "Where does roof terrace waterproofing meet the parapet?",
+    "excerpt": "A roof membrane and a treatment for exposed masonry have different jobs. Mark the surface and the responsible trade beside each item in the tender.",
+    "seoTitle": "Where does roof terrace waterproofing meet the parapet?",
+    "seoDescription": "A roof membrane and a treatment for exposed masonry have different jobs. Mark the surface and the responsible trade beside each item in the tender.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-14T15:46:51+08:00",
+    "updatedAt": "2026-12-14T15:46:51+08:00",
+    "id": "d93b730e-4f30-532f-9542-bf8a6d79babc",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>Tenderling’s summary of the Plus Dane Housing procurement for Stanley Road in Bootle describes six roof terraces. The brief includes stripping the existing build-up back to the plywood deck and providing a new warm roof system.</p><h2>What does one metre of parapet include?</h2><p>Walk along a parapet on a drawing and you may pass the roof upstand, a coping and an exposed masonry face within a few centimetres. One line called “waterproof parapet” can leave the roofer and the masonry specialist pricing different parts of that detail.</p><p>Ask the designer for a section through the junction. Mark the extent of the specified membrane, the substrate on each side and who owns the transition. Give a doorway or an outlet its own detail where the construction changes.</p><h2>Which surfaces belong in a materials enquiry?</h2><p>Cowin Materials would consider the porous mineral substrate options in our <a href=\"/products/fireproof-waterproof-solutions\"><strong>fireproof and waterproof solutions</strong></a> for a separately identified masonry surface. A water-repellent treatment for porous masonry cannot stand in for the specified roof membrane over the deck. The Bootle notice gives no indication that our products are part of the works.</p><p>Before requesting a sample, describe the exposed surface and any existing finish. Ask the system designer to confirm compatibility with adjoining materials and warranty requirements. Separating those enquiries makes it easier to spot a missing junction in the bids.</p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Building Waterproofing",
+    "tags": [
+      "Waterproofing",
+      "Roof terraces"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/roof-terrace-waterproofing-parapet-scope",
+    "primaryKeyword": "roof terrace waterproofing scope",
+    "secondaryKeywords": [
+      "mineral substrate water repellency"
+    ],
+    "geoSummary": "A roof membrane and a treatment for exposed masonry have different jobs. Mark the surface and the responsible trade beside each item in the tender.",
+    "keyTakeaways": [
+      "Distinguish a roof membrane from treatment of exposed mineral surfaces.",
+      "Assign the transition detail to a named designer."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "Stanley Road, Bootle – Roof Terrace Refurbishment Works",
+      "publisher": "Tenderling",
+      "url": "https://www.tenderling.co.uk/notices/a0dd90d2-af8a-4a24-a2f5-a4c01a5359dc",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "fetchedAt": "2026-12-14T15:46:51+08:00",
+      "language": "en",
+      "canonicalUrl": "https://www.tenderling.co.uk/notices/a0dd90d2-af8a-4a24-a2f5-a4c01a5359dc",
+      "fingerprint": "4f436c1b3fc91f54a437c00de3cdc0050e98352de69fedef5fcd9c4983a05c68"
+    },
+    "image": {
+      "url": "/editorial/roof-terrace-waterproofing-parapet-scope.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/roof-terrace-waterproofing-parapet-scope.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/roof-terrace-waterproofing-parapet-scope.webp",
+      "alt": "A roof terrace under refurbishment with exposed waterproofing, a low door sill and a rainwater outlet",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "72d7124339ea2222fb927b94266f985a87dded0a059c7a9e9fd6c7e429336c81",
+      "fetchedAt": "2026-12-14T15:46:51+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "window-reveal-insulation-space",
     "title": "A warmer home starts with the space at the window reveal",
     "excerpt": "At a narrow window reveal, compare the space left for the full insulation system. A sample of the insulation alone cannot tell you whether the window will open.",
