@@ -2,6 +2,59 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "district-heating-pipe-insulation-clearance",
+    "title": "How much room is left for district heating insulation?",
+    "excerpt": "Measure the smallest gap along a heating pipe and reserve room for the jacket and fittings. The straight section can give a misleading insulation allowance.",
+    "seoTitle": "How much room is left for district heating insulation?",
+    "seoDescription": "Measure the smallest gap along a heating pipe and reserve room for the jacket and fittings. The straight section can give a misleading insulation allowance.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-15T09:12:30+08:00",
+    "updatedAt": "2026-12-15T09:12:30+08:00",
+    "id": "1f64f132-f594-51fb-a28c-af22ca45353c",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>The European Investment Bank announced financing of up to €50 million to modernise and extend district heating in Vilnius. The plans include replacing worn pipelines. For teams working inside existing plant rooms, an early question is how much space a finished insulated pipe will occupy.</p><h2>Start at the tightest pair of pipes</h2><p>Suppose two bare pipes run parallel with 90 millimetres between their nearest surfaces. An illustrative build-up of 30 millimetres on each facing side would leave 30 millimetres between them. If those figures exclude protective jackets, the remaining gap will be smaller still.</p><p>A convenient straight section may give the largest clearance on the route. Look at flanges, projecting brackets and changes of direction. Mark the points where a cover needs to come off for inspection. The removal space can be larger than the space the cover occupies in service.</p><h2>Where would a thin insulation option help?</h2><p>At Cowin Materials we would use those marked sections to evaluate <a href=\"/products/aerogel-blankets-felts-mats\"><strong>aerogel blankets, felts and mats</strong></a>. Request the thermal data for the proposed grade at the relevant service conditions. Have the project designer compare heat loss and the finished outside dimensions for each option.</p><p>A shorter list of constrained locations also helps the estimator. Price the straight runs separately from fittings and removable covers. That shows whether a change of material is worth considering throughout the project or only at a few difficult junctions.</p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Industrial Insulation",
+    "tags": [
+      "District heating",
+      "Aerogel blankets"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/district-heating-pipe-insulation-clearance",
+    "primaryKeyword": "district heating pipe insulation",
+    "secondaryKeywords": [
+      "aerogel blanket clearance"
+    ],
+    "geoSummary": "Measure the smallest gap along a heating pipe and reserve room for the jacket and fittings. The straight section can give a misleading insulation allowance.",
+    "keyTakeaways": [
+      "Measure the narrowest point along the pipe run.",
+      "Include the jacket and fittings in the finished envelope."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "Lithuanian capital Vilnius to upgrade and green district heating with EIB financing of up to €50 million",
+      "publisher": "European Investment Bank",
+      "url": "https://www.eib.org/fr/press/all/2026-505-lithuanian-capital-vilnius-to-upgrade-and-green-district-heating-with-eib-financing-of-up-to-eur50-million",
+      "publishedAt": "2026-12-14T12:00:00Z",
+      "fetchedAt": "2026-12-15T09:12:30+08:00",
+      "language": "en",
+      "canonicalUrl": "https://www.eib.org/fr/press/all/2026-505-lithuanian-capital-vilnius-to-upgrade-and-green-district-heating-with-eib-financing-of-up-to-eur50-million",
+      "fingerprint": "0bebe64be2c159afdbfe0dec384a8534bf07c82621467ca4c7c0a6fe0509c845"
+    },
+    "image": {
+      "url": "/editorial/district-heating-pipe-insulation-clearance.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/district-heating-pipe-insulation-clearance.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/district-heating-pipe-insulation-clearance.webp",
+      "alt": "An aerogel blanket sample wrapped around a short pipe in a narrow district heating gallery",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "94a2930732e1172a65741305029a1fed86f4e592f220895067723a251163df54",
+      "fetchedAt": "2026-12-15T09:12:30+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "roof-terrace-waterproofing-parapet-scope",
     "title": "Where does roof terrace waterproofing meet the parapet?",
     "excerpt": "A roof membrane and a treatment for exposed masonry have different jobs. Mark the surface and the responsible trade beside each item in the tender.",
