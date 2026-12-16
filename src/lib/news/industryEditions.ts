@@ -2,6 +2,59 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "masonry-water-repellent-test-patch",
+    "title": "What should a masonry water repellent test patch show?",
+    "excerpt": "Leave an untreated area beside each masonry test patch. It helps the owner see whether a change in colour came from cleaning, treatment or uneven drying.",
+    "seoTitle": "What should a masonry water repellent test patch show?",
+    "seoDescription": "Leave an untreated area beside each masonry test patch. It helps the owner see whether a change in colour came from cleaning, treatment or uneven drying.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-16T09:53:01+08:00",
+    "updatedAt": "2026-12-16T09:53:01+08:00",
+    "id": "eabf1ca7-6a61-5f76-9ac4-d3041b8f1be8",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>Longnor Intelligence reports that The Darlington in Wolverhampton has completed a £3.5 million exterior restoration. The work included specialist stone cleaning and a breathable protective membrane. For an owner considering a penetrating treatment elsewhere, the cleaning step deserves a photo of its own.</p><h2>Which surface makes a fair comparison?</h2><p>A freshly cleaned patch of stone often looks different from the untouched wall around it. Photograph it only after treatment and the owner may attribute the entire change to the water repellent.</p><p>We would photograph two comparable areas after the same cleaning and drying process. With the project specialist’s approval, leave one untreated and use the other for the trial. Repeat the comparison on brick if the facade contains both materials.</p><h2>Look again when the wall is dry</h2><p>When assessing our <a href=\"/products/fireproof-waterproof-solutions/silicon-penetrating-water-repellent\"><strong>Silicon-Based Penetrating Water Repellent</strong></a>, keep the frame wide enough to include the comparison area and a mortar joint. Record the date, exposure and time since application. Photograph both areas again in similar light after the specified curing period.</p><p>A close-up of water beads shows what the surface looked like at that moment. For a decision on the whole elevation, ask the project specialist to review the dry appearance and the water absorption results against the agreed specification.</p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Building Waterproofing",
+    "tags": [
+      "Masonry",
+      "Water repellents"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/masonry-water-repellent-test-patch",
+    "primaryKeyword": "masonry water repellent test patch",
+    "secondaryKeywords": [
+      "stone and brick facade"
+    ],
+    "geoSummary": "Leave an untreated area beside each masonry test patch. It helps the owner see whether a change in colour came from cleaning, treatment or uneven drying.",
+    "keyTakeaways": [
+      "Keep a comparable untreated area beside each sample.",
+      "Record the condition of both surfaces after drying."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "Wolverhampton's 'The Darlington' completes £3.5m exterior restoration",
+      "publisher": "Longnor Intelligence",
+      "url": "https://intelligence.longnorheritage.co.uk/news/wolverhamptons-the-darlington-completes-35m-exterior-restoration",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "fetchedAt": "2026-12-16T09:53:01+08:00",
+      "language": "en",
+      "canonicalUrl": "https://intelligence.longnorheritage.co.uk/news/wolverhamptons-the-darlington-completes-35m-exterior-restoration",
+      "fingerprint": "62c7ca6da70bb21895a48954c177aff11f685897a5f4714b2595a10a1ae58113"
+    },
+    "image": {
+      "url": "/editorial/masonry-water-repellent-test-patch.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/masonry-water-repellent-test-patch.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/masonry-water-repellent-test-patch.webp",
+      "alt": "Water droplets on adjoining red brick and pale stone on a masonry facade",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "aaf501dbef8ad4d66f46d1ded64a8905fdbc70c05f839b9aa10da8d31848fe72",
+      "fetchedAt": "2026-12-16T09:53:01+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "district-heating-pipe-insulation-clearance",
     "title": "How much room is left for district heating insulation?",
     "excerpt": "Measure the smallest gap along a heating pipe and reserve room for the jacket and fittings. The straight section can give a misleading insulation allowance.",
