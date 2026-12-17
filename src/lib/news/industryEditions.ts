@@ -2,6 +2,59 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "window-reveal-aerogel-blanket-clearance",
+    "title": "How much room is left for insulation at a window reveal?",
+    "excerpt": "The narrowest point beside an open sash can decide how much insulation will fit. Allow space for the finish before comparing blanket samples.",
+    "seoTitle": "How much room is left for insulation at a window reveal?",
+    "seoDescription": "The narrowest point beside an open sash can decide how much insulation will fit. Allow space for the finish before comparing blanket samples.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-17T09:17:41+08:00",
+    "updatedAt": "2026-12-17T09:17:41+08:00",
+    "id": "60333dd7-5379-51e6-98d0-6f348108c35a",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>In its 16 December response on reforms to energy performance certificates, the UK government described four headline measures for reformed domestic certificates. One concerns how the building fabric performs.</p><h2>An open window can change the detail</h2><p>A surveyor finds 25 mm of clearance at the side of a closed window. The drawing looks generous until the sash opens. A hinge or handle may need some of the space that looked available with the window shut.</p><p>Suppose the narrowest usable gap is 18 mm and the proposed lining and finish together take 8 mm. That leaves at most 10 mm for insulation and any other layers. The figures illustrate a clearance check only.</p><h2>What to send with a sample request</h2><p>For our <a href=\"/products/aerogel-blankets-felts-mats\"><strong>Aerogel Blankets, Felts &amp; Mats</strong></a> range, we would ask for a dimensioned section through the tightest point, including the moving hardware. State whether the dimension is to the bare substrate or to the finished face.</p><p>The designer can then check the full assembly, including moisture behaviour and the junction with the frame. The fact that a sample fits cannot establish the energy rating of the building.</p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Building Waterproofing",
+    "tags": [
+      "Window reveals",
+      "Insulation"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/window-reveal-aerogel-blanket-clearance",
+    "primaryKeyword": "window reveal insulation space",
+    "secondaryKeywords": [
+      "aerogel blanket dimensions"
+    ],
+    "geoSummary": "The narrowest point beside an open sash can decide how much insulation will fit. Allow space for the finish before comparing blanket samples.",
+    "keyTakeaways": [
+      "Measure the narrowest clearance with the window open.",
+      "Deduct the thickness of the proposed finish."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "Reforms to the Energy Performance of Buildings regime – full government response",
+      "publisher": "UK Government",
+      "url": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime/outcome/reforms-to-the-energy-performance-of-buildings-regime-full-government-response",
+      "publishedAt": "2026-12-16",
+      "fetchedAt": "2026-12-17T09:17:41+08:00",
+      "language": "en",
+      "canonicalUrl": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime/outcome/reforms-to-the-energy-performance-of-buildings-regime-full-government-response",
+      "fingerprint": "55759b2bb90aed61c96479a17cb4f441ecaae883b8823d3dc6f43b466bf3d766"
+    },
+    "image": {
+      "url": "/editorial/window-reveal-aerogel-blanket-clearance.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/window-reveal-aerogel-blanket-clearance.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/window-reveal-aerogel-blanket-clearance.webp",
+      "alt": "A roll of pale insulation beside a folding rule and an unfinished brick window reveal",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "488868d6027c90d1d2dbb5c1817abe5bdd796fdcfc47a356aaedd697fee7879d",
+      "fetchedAt": "2026-12-17T09:17:41+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "masonry-water-repellent-test-patch",
     "title": "What should a masonry water repellent test patch show?",
     "excerpt": "Leave an untreated area beside each masonry test patch. It helps the owner see whether a change in colour came from cleaning, treatment or uneven drying.",
