@@ -2,6 +2,59 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "roof-terrace-threshold-waterproofing-quote",
+    "title": "Who prices the threshold when a roof terrace is stripped?",
+    "excerpt": "A terrace estimate measured in square metres can leave the doorway unpriced. Mark the membrane termination and the adjoining surface on a separate detail.",
+    "seoTitle": "Who prices the threshold when a roof terrace is stripped?",
+    "seoDescription": "A terrace estimate measured in square metres can leave the doorway unpriced. Mark the membrane termination and the adjoining surface on a separate detail.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-20T12:37:04+08:00",
+    "updatedAt": "2026-12-20T12:37:04+08:00",
+    "id": "ccfbcbd2-e9db-5557-a7ae-bdaed5aed755",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>A notice listed by Ktenders on 18 December describes refurbishment at Stanley Road in Bootle. The scope includes removing existing decking and waterproofing layers, checking a plywood deck and altering thresholds and upstands.</p><h2>Where two estimates can leave a gap</h2><p>A roofing contractor may allow for a new membrane across the main deck. The door contractor may price work on the frame. Each can reasonably expect the other to cover the short return where the membrane meets the doorway.</p><p>We would ask the estimator to draw that junction in section and name the contractor responsible for each part. The drawing should identify the material exposed when the decking comes up and who will check it before the price is final.</p><h2>Which surface is actually being treated?</h2><p>Cowin Materials lists <a href=\"/products/fireproof-waterproof-solutions\"><strong>CW-WP-01 penetrating water repellent</strong></a> for porous mineral substrates. That description does not establish suitability for the plywood deck or supply a membrane detail at the door.</p><p>If a separate masonry surface is being considered for treatment, mark it on the drawing and state its area. This allows the material supplier to quote that surface while the designer resolves the waterproofing junction with the roofing contractor.</p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Building Waterproofing",
+    "tags": [
+      "Thresholds",
+      "Roof terrace"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/roof-terrace-threshold-waterproofing-quote",
+    "primaryKeyword": "roof terrace threshold waterproofing",
+    "secondaryKeywords": [
+      "porous mineral substrates"
+    ],
+    "geoSummary": "A terrace estimate measured in square metres can leave the doorway unpriced. Mark the membrane termination and the adjoining surface on a separate detail.",
+    "keyTakeaways": [
+      "Assign the threshold detail to a named contractor.",
+      "Identify masonry separately from the deck."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "Stanley Road, Bootle - Roof Terrace Refurbishment",
+      "publisher": "Ktenders",
+      "url": "https://ktenders.co.uk/tender/construction-north-west-120167-2026/",
+      "publishedAt": "2026-12-18",
+      "fetchedAt": "2026-12-20T12:37:04+08:00",
+      "language": "en",
+      "canonicalUrl": "https://ktenders.co.uk/tender/construction-north-west-120167-2026/",
+      "fingerprint": "a147597aa0624a0833989f90491d31cda4814627ca16f3972ffc8f5a291eba99"
+    },
+    "image": {
+      "url": "/editorial/roof-terrace-threshold-waterproofing-quote.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/roof-terrace-threshold-waterproofing-quote.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/roof-terrace-threshold-waterproofing-quote.webp",
+      "alt": "Lifted timber boards beside a flat roof membrane and a glazed door threshold",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "789824277160938fea7d41866a8f38d10d5129f835c37d0e9f71f775f2c8a355",
+      "fetchedAt": "2026-12-20T12:37:04+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "window-reveal-aerogel-blanket-clearance",
     "title": "How much room is left for insulation at a window reveal?",
     "excerpt": "The narrowest point beside an open sash can decide how much insulation will fit. Allow space for the finish before comparing blanket samples.",
