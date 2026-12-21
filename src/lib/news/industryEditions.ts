@@ -2,6 +2,59 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "aerogel-blanket-retrofit-area-energy-estimate",
+    "title": "Pricing aerogel blanket for six square metres of a 60 m² wall",
+    "excerpt": "Mark the treated area on the elevation before comparing insulation quotes. A strip at a junction might cover only a tenth of the wall.",
+    "seoTitle": "Pricing aerogel blanket for six square metres of a 60 m² wall",
+    "seoDescription": "Mark the treated area on the elevation before comparing insulation quotes. A strip at a junction might cover only a tenth of the wall.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-21T09:27:26+08:00",
+    "updatedAt": "2026-12-21T09:27:26+08:00",
+    "id": "417f38b2-a5bd-5b9a-8792-03ee58a11a43",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>IN Site reported on 18 December that proposed changes to domestic energy performance certificates in England and Wales would give building fabric and estimated energy cost separate measures. The timetable was still subject to readiness.</p><h2>Where the square metres come from</h2><p>Consider a wall with 30 metres of junctions where the available space is tight. A 200 mm strip along those junctions covers six square metres before overlaps or waste. The whole elevation might cover 60 square metres.</p><p>A supplier quoting the strip needs its width and length. The person modelling the building also needs to know what covers the other 54 square metres and how the two insulation systems meet.</p><h2>The drawing that keeps the estimates comparable</h2><p>For products in our <a href=\"/products/aerogel-blankets-felts-mats\"><strong>Aerogel Blankets, Felts &amp; Mats</strong></a> range, we would ask the designer to shade the constrained areas and label the available thickness at each detail. A separate line can account for cutting waste.</p><p>Keep the cost of that material beside its measured area. An estimate of household energy bills requires a wider building assessment than a price per square metre of blanket.</p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Building Waterproofing",
+    "tags": [
+      "Aerogel",
+      "Wall retrofit"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/aerogel-blanket-retrofit-area-energy-estimate",
+    "primaryKeyword": "aerogel blanket coverage",
+    "secondaryKeywords": [
+      "insulation thickness at junctions"
+    ],
+    "geoSummary": "Mark the treated area on the elevation before comparing insulation quotes. A strip at a junction might cover only a tenth of the wall.",
+    "keyTakeaways": [
+      "Measure the length and width of the treated strips.",
+      "State the available thickness at each junction."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "EPC overhaul separates fabric from running costs",
+      "publisher": "IN Site",
+      "url": "https://insitemagazine.co.uk/epc-overhaul-separates-fabric-from-running-costs/",
+      "publishedAt": "2026-12-18",
+      "fetchedAt": "2026-12-21T09:27:26+08:00",
+      "language": "en",
+      "canonicalUrl": "https://insitemagazine.co.uk/epc-overhaul-separates-fabric-from-running-costs/",
+      "fingerprint": "8d460ce454c25858ba5ff1e8c380955f05e04688efb089bae4772b88650cbbbf"
+    },
+    "image": {
+      "url": "/editorial/aerogel-blanket-retrofit-area-energy-estimate.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/aerogel-blanket-retrofit-area-energy-estimate.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/aerogel-blanket-retrofit-area-energy-estimate.webp",
+      "alt": "A roll of thin insulation blanket and a sample at the junction of a timber stud and masonry",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "23b7e84c226e5e9e1d11611646fdbf8c09ef0deef0bc83a4d5bf326bb1e0b821",
+      "fetchedAt": "2026-12-21T09:27:26+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "roof-terrace-threshold-waterproofing-quote",
     "title": "Who prices the threshold when a roof terrace is stripped?",
     "excerpt": "A terrace estimate measured in square metres can leave the doorway unpriced. Mark the membrane termination and the adjoining surface on a separate detail.",
