@@ -2,6 +2,59 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "water-repellent-existing-wall-admixture",
+    "title": "Can a surface water repellent replace a concrete admixture?",
+    "excerpt": "A concrete admixture belongs in the mix design. For a wall already in place, the first question is where the water is entering.",
+    "seoTitle": "Can a surface water repellent replace a concrete admixture?",
+    "seoDescription": "A concrete admixture belongs in the mix design. For a wall already in place, the first question is where the water is entering.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-22T09:16:35+08:00",
+    "updatedAt": "2026-12-22T09:16:35+08:00",
+    "id": "14be58e0-69ce-5a9f-b7da-2a6c7f0628b0",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>On December 21, Penetron reported that a crystalline admixture had been specified for below-grade concrete at the Ritz-Carlton Residences in Sarasota, Florida. The company described exposure to high groundwater.</p><h2>Two items on the same elevation</h2><p>Take an existing building with an exposed masonry wall above ground and a wet joint in the basement. The contractor marks both areas in blue on a drawing. One area total would put both problems on the same line of the tender.</p><p>For the exposed wall, the supplier can start with the substrate and any previous treatment. For the wet joint, the design team needs to establish the water path and pressure conditions before selecting a remedy.</p><h2>Where we would consider a surface treatment</h2><p>Our <a href=\"/products/fireproof-waterproof-solutions\"><strong>Fireproof &amp; Waterproof Solutions</strong></a> page lists CW-WP-01 as a penetrating water repellent for porous mineral substrates. We would review it for a suitable exposed surface once we know the condition of that surface.</p><p>The listing gives no basis for substituting CW-WP-01 for the Sarasota admixture or specifying it to repair a joint under water pressure. Keep the basement detail separate when comparing quotations.</p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Building Waterproofing",
+    "tags": [
+      "Water repellents",
+      "Concrete"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/water-repellent-existing-wall-admixture",
+    "primaryKeyword": "concrete admixture or surface water repellent",
+    "secondaryKeywords": [
+      "porous mineral substrates"
+    ],
+    "geoSummary": "A concrete admixture belongs in the mix design. For a wall already in place, the first question is where the water is entering.",
+    "keyTakeaways": [
+      "Identify the water path on each wall.",
+      "Review the basement joint as a separate detail."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "Penetron Crystalline Waterproofing Specified for Below-Grade Concrete at New Ritz-Carlton Tower in Florida",
+      "publisher": "Penetron via PR Newswire",
+      "url": "https://www.streetinsider.com/PRNewswire/Penetron%2BCrystalline%2BWaterproofing%2BSpecified%2Bfor%2BBelow-Grade%2BConcrete%2Bat%2BNew%2BRitz-Carlton%2BTower%2Bin%2BFlorida/27498134.html",
+      "publishedAt": "2026-12-21",
+      "fetchedAt": "2026-12-22T09:16:35+08:00",
+      "language": "en",
+      "canonicalUrl": "https://www.streetinsider.com/PRNewswire/Penetron%2BCrystalline%2BWaterproofing%2BSpecified%2Bfor%2BBelow-Grade%2BConcrete%2Bat%2BNew%2BRitz-Carlton%2BTower%2Bin%2BFlorida/27498134.html",
+      "fingerprint": "d846b44498ec661446eed5b90bb5add733fd5b5f3f4da628227f89b07794e8cc"
+    },
+    "image": {
+      "url": "/editorial/water-repellent-existing-wall-admixture.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/water-repellent-existing-wall-admixture.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/water-repellent-existing-wall-admixture.webp",
+      "alt": "A cast concrete basement wall and slab with stacked formwork near a coastal skyline",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "2e031f6dcbf7b8188c8ad587eb67be3aadf9122f902536d80e0d0cffe8877472",
+      "fetchedAt": "2026-12-22T09:16:35+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "aerogel-blanket-retrofit-area-energy-estimate",
     "title": "Pricing aerogel blanket for six square metres of a 60 m² wall",
     "excerpt": "Mark the treated area on the elevation before comparing insulation quotes. A strip at a junction might cover only a tenth of the wall.",
