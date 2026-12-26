@@ -2,6 +2,59 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "roof-waterproofing-exposed-masonry-area",
+    "title": "Which surfaces belong in a masonry water repellent quote?",
+    "excerpt": "Measure the masonry that will remain exposed after the renovation. Check the roof and facade drawings for areas counted twice.",
+    "seoTitle": "Which surfaces belong in a masonry water repellent quote?",
+    "seoDescription": "Measure the masonry that will remain exposed after the renovation. Check the roof and facade drawings for areas counted twice.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-26T09:14:25+08:00",
+    "updatedAt": "2026-12-26T09:14:25+08:00",
+    "id": "a27c64a2-8837-5651-a743-f50882e6064e",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>On December 25, Beijing Daily described housing upgrades in Yanshan, Fangshan District. The wider programme included exterior wall insulation, window and door work, and roof waterproofing and insulation.</p><h2>Trace the finish around the parapet</h2><p>A roof drawing can show a strip of wall above the finished roof. Part of that strip may be covered by a membrane upstand or metal flashing. The facade drawing may count the same wall again.</p><p>We would mark each face on one section and identify its final exposed finish. Keep existing paint, new cladding and the membrane separate from bare mineral surfaces.</p><h2>How much area goes to the supplier?</h2><p>Suppose a wall measures 30 square metres and the final detail covers 8 square metres with other finishes. At most 22 square metres remain to assess. A substrate check can reduce the figure further.</p><p>For <a href=\"/products/fireproof-waterproof-solutions\"><strong>CW-WP-01 water repellent</strong></a>, send photographs and the finish schedule for the exposed porous mineral areas. Ask for a compatibility review and trial coverage on the proposed surface. Leave the roof membrane in its own specification.</p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Building Waterproofing",
+    "tags": [
+      "Water repellents",
+      "Masonry"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/roof-waterproofing-exposed-masonry-area",
+    "primaryKeyword": "masonry water repellent coverage",
+    "secondaryKeywords": [
+      "porous mineral substrates"
+    ],
+    "geoSummary": "Measure the masonry that will remain exposed after the renovation. Check the roof and facade drawings for areas counted twice.",
+    "keyTakeaways": [
+      "Mark the final finish on each exposed face.",
+      "Check where the membrane covers the parapet."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "北京寒潮+大风双预警！小区改造后，老人的小棉袄“退役”了 | 北京日报",
+      "publisher": "Beijing Daily",
+      "url": "https://pc.bjd.com.cn/detail?id=s6b2e1f70e4b039a8e2f53f5b",
+      "publishedAt": "2026-12-25",
+      "fetchedAt": "2026-12-26T09:14:25+08:00",
+      "language": "zh-CN",
+      "canonicalUrl": "https://pc.bjd.com.cn/detail?id=s6b2e1f70e4b039a8e2f53f5b",
+      "fingerprint": "d8a03066f5a4b721480577e1a6687bda59617ca707d9ce11203f2d64d748a27d"
+    },
+    "image": {
+      "url": "/editorial/roof-waterproofing-exposed-masonry-area.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/roof-waterproofing-exposed-masonry-area.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/roof-waterproofing-exposed-masonry-area.webp",
+      "alt": "A roof membrane at a brick parapet with apartment renovation work beyond",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "ba34a7171a5c45211691dcf754e3db230ac4587144231a72ae8337f38b638456",
+      "fetchedAt": "2026-12-26T09:14:25+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "water-repellent-existing-wall-admixture",
     "title": "Can a surface water repellent replace a concrete admixture?",
     "excerpt": "A concrete admixture belongs in the mix design. For a wall already in place, the first question is where the water is entering.",
