@@ -2,6 +2,59 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "masonry-water-repellent-repair-sample-panel",
+    "title": "Which bricks belong on a water repellent sample panel?",
+    "excerpt": "A panel built entirely from new brick leaves out the most visible part of a repaired façade, where fresh mortar meets the original wall.",
+    "seoTitle": "Which bricks belong on a water repellent sample panel?",
+    "seoDescription": "A panel built entirely from new brick leaves out the most visible part of a repaired façade, where fresh mortar meets the original wall.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-27T09:27:20+08:00",
+    "updatedAt": "2026-12-27T09:27:20+08:00",
+    "id": "b1d486ff-624a-5a95-ba41-707869971b29",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>On December 25, Xinhua described repairs to the former residence of Li Jifu in Tianjin. The team repaired damaged red brickwork and retained original materials in place wherever possible. The report makes no claim about a water repellent.</p><h2>What the sample should include</h2><p>On another repair, a contractor might send a new brick to the supplier for review. The architect will see that brick alongside weathered masonry and newly pointed joints. Those three surfaces can look quite different when they dry.</p><p>We would ask the project team to identify representative materials for an off-wall sample. Keep an untreated section of each material alongside the proposed finish so the reviewer can judge any change in tone or sheen.</p><h2>The decision before a quantity estimate</h2><p>Our <a href=\"/products/fireproof-waterproof-solutions\"><strong>CW-WP-01 water repellent</strong></a> is an option for review on porous mineral surfaces. The project’s conservation specialist should decide whether a surface treatment belongs in the repair at all.</p><p>If a trial is authorised, photograph the approved panel in the same light before and after treatment. Record which brick and mortar were used. A colour approval on the replacement brick alone leaves the rest of the wall undecided.</p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Building Waterproofing",
+    "tags": [
+      "Water repellents",
+      "Masonry"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/masonry-water-repellent-repair-sample-panel",
+    "primaryKeyword": "brick water repellent sample panel",
+    "secondaryKeywords": [
+      "porous mineral substrates"
+    ],
+    "geoSummary": "A panel built entirely from new brick leaves out the most visible part of a repaired façade, where fresh mortar meets the original wall.",
+    "keyTakeaways": [
+      "Represent the original masonry, replacement brick and new mortar.",
+      "Keep an untreated section for each material."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "文旅新探｜洋楼未老，光阴常新_凤凰网",
+      "publisher": "Xinhua via iFeng",
+      "url": "https://news.ifeng.com/c/8z9AxVgbaGi",
+      "publishedAt": "2026-12-25",
+      "fetchedAt": "2026-12-27T09:27:20+08:00",
+      "language": "zh-CN",
+      "canonicalUrl": "https://news.ifeng.com/c/8z9AxVgbaGi",
+      "fingerprint": "95ce9e9be247c61efdecbf57878e379a43912e792fa0fd203f2d77e5547a5046"
+    },
+    "image": {
+      "url": "/editorial/masonry-water-repellent-repair-sample-panel.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/masonry-water-repellent-repair-sample-panel.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/masonry-water-repellent-repair-sample-panel.webp",
+      "alt": "A red brick sample panel, two loose bricks and pointing tools on a workbench",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "d3065c73dfab4f047023d65ccf36ceb729f7112ff2889222019a4367a310e3ff",
+      "fetchedAt": "2026-12-27T09:27:20+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "roof-waterproofing-exposed-masonry-area",
     "title": "Which surfaces belong in a masonry water repellent quote?",
     "excerpt": "Measure the masonry that will remain exposed after the renovation. Check the roof and facade drawings for areas counted twice.",
