@@ -3,15 +3,15 @@ import type { NewsArticle } from "./types";
 export const industryEditions: NewsArticle[] = [
   {
     "slug": "masonry-water-repellent-repair-sample-panel",
-    "title": "Which bricks belong on a water repellent sample panel?",
-    "excerpt": "A panel built entirely from new brick leaves out the most visible part of a repaired façade, where fresh mortar meets the original wall.",
-    "seoTitle": "Which bricks belong on a water repellent sample panel?",
-    "seoDescription": "A panel built entirely from new brick leaves out the most visible part of a repaired façade, where fresh mortar meets the original wall.",
+    "title": "A brick repair sample for a water repellent trial",
+    "excerpt": "Hold a new brick against the old wall. Now look at the fresh joint between them. A sample of new brick alone leaves out two of those surfaces.",
+    "seoTitle": "A brick repair sample for a water repellent trial",
+    "seoDescription": "Hold a new brick against the old wall. Now look at the fresh joint between them. A sample of new brick alone leaves out two of those surfaces.",
     "authorName": "Cowin Materials",
     "publishedAt": "2026-12-27T09:27:20+08:00",
-    "updatedAt": "2026-12-27T09:27:20+08:00",
+    "updatedAt": "2026-12-27T11:24:40+08:00",
     "id": "b1d486ff-624a-5a95-ba41-707869971b29",
-    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>On December 25, Xinhua described repairs to the former residence of Li Jifu in Tianjin. The team repaired damaged red brickwork and retained original materials in place wherever possible. The report makes no claim about a water repellent.</p><h2>What the sample should include</h2><p>On another repair, a contractor might send a new brick to the supplier for review. The architect will see that brick alongside weathered masonry and newly pointed joints. Those three surfaces can look quite different when they dry.</p><p>We would ask the project team to identify representative materials for an off-wall sample. Keep an untreated section of each material alongside the proposed finish so the reviewer can judge any change in tone or sheen.</p><h2>The decision before a quantity estimate</h2><p>Our <a href=\"/products/fireproof-waterproof-solutions\"><strong>CW-WP-01 water repellent</strong></a> is an option for review on porous mineral surfaces. The project’s conservation specialist should decide whether a surface treatment belongs in the repair at all.</p><p>If a trial is authorised, photograph the approved panel in the same light before and after treatment. Record which brick and mortar were used. A colour approval on the replacement brick alone leaves the rest of the wall undecided.</p>",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>On December 25, Xinhua described repairs to the former residence of Li Jifu in Tianjin. The team repaired damaged red brickwork and kept original materials in place wherever possible. The report describes the brick repairs without identifying any water repellent.</p><h2>First ask whether the wall needs a treatment</h2><p>On a conservation job, the project specialist should decide whether to consider a surface treatment at all. If the brief allows one, the supplier needs to know which faces are porous and which have an existing finish.</p><p>Cowin Materials lists <a href=\"/products/fireproof-waterproof-solutions\"><strong>CW-WP-01 water repellent</strong></a> as a penetrating treatment for porous mineral substrates. A sample of the replacement brick can help screen the material. It can’t tell you how the original brick or new pointing will look beside it.</p><h2>A panel the architect can compare</h2><p>Where a trial is authorised, agree on an off-wall panel with the conservation team. Leave an untreated portion of each material in view. Record the brick and mortar used and photograph the panel in the same light before and after treatment.</p><p>For a CW-WP-01 review, send photos, the substrate description, any previous coating and the area under consideration. Include the appearance criteria the architect will use to judge the trial before asking for a full wall quantity.</p><p><a href=\"/request-quote?request=Ask+for+Product+Selection\"><strong>Request a substrate review</strong></a></p>",
     "status": "published",
     "indexable": true,
     "language": "en",
@@ -25,10 +25,10 @@ export const industryEditions: NewsArticle[] = [
     "secondaryKeywords": [
       "porous mineral substrates"
     ],
-    "geoSummary": "A panel built entirely from new brick leaves out the most visible part of a repaired façade, where fresh mortar meets the original wall.",
+    "geoSummary": "Hold a new brick against the old wall. Now look at the fresh joint between them. A sample of new brick alone leaves out two of those surfaces.",
     "keyTakeaways": [
-      "Represent the original masonry, replacement brick and new mortar.",
-      "Keep an untreated section for each material."
+      "Confirm that the project allows surface treatment.",
+      "Compare the finish on original brick, replacement brick and mortar."
     ],
     "originType": "external_industry",
     "source": {

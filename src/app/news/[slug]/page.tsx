@@ -13,9 +13,11 @@ type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props) {
   const article = await getPublishedNewsBySlug((await params).slug);
-  return article
+  const meta = article
     ? createPageMetadata({ title: article.seoTitle, description: article.seoDescription, path: `/news/${article.slug}`, keywords: [article.primaryKeyword || "aerogel news", ...article.secondaryKeywords], index: article.indexable })
     : createPageMetadata({ title: "News Brief Not Found | Cowin Materials", description: "The requested Cowin Materials news brief was not found.", path: "/news", index: false });
+  if (article?.slug === "masonry-water-repellent-repair-sample-panel") return { ...meta, openGraph: { ...meta.openGraph, type: "article" as const, images: [absoluteUrl(article.image.url)] } };
+  return meta;
 }
 
 export default async function NewsDetailPage({ params }: Props) {
