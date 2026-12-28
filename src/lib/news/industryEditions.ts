@@ -2,6 +2,59 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "water-repellent-wall-or-basement-leak",
+    "title": "Can one water repellent cover a damp wall and a leaking basement?",
+    "excerpt": "Water marks below an upstairs window and a drip in the basement may appear on the same maintenance ticket. They need separate entries on the material request.",
+    "seoTitle": "Can one water repellent cover a damp wall and a leaking basement?",
+    "seoDescription": "Water marks below an upstairs window and a drip in the basement may appear on the same maintenance ticket. They need separate entries on the material request.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-28T09:22:59+08:00",
+    "updatedAt": "2026-12-28T09:22:59+08:00",
+    "id": "9ad2fabd-440a-56a6-b066-fe63a1d14eb2",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>On December 24, a Huashang Daily report carried by The Paper described dampness in upper-floor flats and water ingress below ground at a residential block in Xi’an. The reports came from different parts of the building. That alone doesn’t establish a common entry path.</p><h2>When a surface treatment makes sense</h2><p>If a survey links the dampness to rain absorbed through sound, porous brick, concrete or stone, our <a href=\"/products/fireproof-waterproof-solutions/silicon-penetrating-water-repellent\"><strong>CW-WP-01 penetrating water repellent</strong></a> is a candidate for a small trial. It penetrates the mineral surface to reduce water uptake.</p><p>An open window joint calls for a joint assessment. Water entering a basement under pressure calls for an investigation of the below-ground system. We wouldn’t price either repair from the area of the exterior wall.</p><h2>What to send with each photo</h2><p>Mark the inside location and the corresponding outside detail. Note whether the symptom follows wind-driven rain, continues through dry weather or appears only after a service runs.</p><p>For a CW-WP-01 enquiry, send the wall material, existing finish and the survey finding for that area. Ask for a trial recommendation before including the whole elevation in the order.</p><p><a href=\"/request-quote?request=Ask+for+Product+Selection\"><strong>Ask about a CW-WP-01 trial</strong></a></p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Building Waterproofing",
+    "tags": [
+      "Water repellents",
+      "Water ingress"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/water-repellent-wall-or-basement-leak",
+    "primaryKeyword": "penetrating water repellent for exterior walls",
+    "secondaryKeywords": [
+      "porous mineral substrates"
+    ],
+    "geoSummary": "Water marks below an upstairs window and a drip in the basement may appear on the same maintenance ticket. They need separate entries on the material request.",
+    "keyTakeaways": [
+      "Trace the leak before choosing a treatment.",
+      "Assess the basement separately from the outside wall."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "西安一小区高层业主家外墙漏水，负一层渗水能听到滴水声，多年维修不彻底，物业回应",
+      "publisher": "Huashang Daily via The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34776082",
+      "publishedAt": "2026-12-24",
+      "fetchedAt": "2026-12-28T09:22:59+08:00",
+      "language": "zh-CN",
+      "canonicalUrl": "https://www.thepaper.cn/newsDetail_forward_34776082",
+      "fingerprint": "7bc2a4db6165890f541ca45324fec80cf4af82e5482f61e49eabe85cc4358cb9"
+    },
+    "image": {
+      "url": "/editorial/water-repellent-wall-or-basement-leak.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/water-repellent-wall-or-basement-leak.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/water-repellent-wall-or-basement-leak.webp",
+      "alt": "Dark damp patches below a window sill on an exterior brick wall",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "ff48a09561de5f5006bd54740019ab795c0147887b29c91bcb7f75a3662b6e4d",
+      "fetchedAt": "2026-12-28T09:22:59+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "masonry-water-repellent-repair-sample-panel",
     "title": "A brick repair sample for a water repellent trial",
     "excerpt": "Hold a new brick against the old wall. Now look at the fresh joint between them. A sample of new brick alone leaves out two of those surfaces.",
