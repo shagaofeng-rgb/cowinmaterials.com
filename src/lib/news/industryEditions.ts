@@ -2,6 +2,60 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "steel-fire-coating-takeoff-section-schedule",
+    "title": "How much steel fire coating does a 900-tonne order need?",
+    "excerpt": "The steel contractor can plan deliveries from a tonnage schedule. The coating estimator still needs to see the sections.",
+    "seoTitle": "How much steel fire coating does a 900-tonne order need?",
+    "seoDescription": "The steel contractor can plan deliveries from a tonnage schedule. The coating estimator still needs to see the sections.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-29T10:47:12+08:00",
+    "updatedAt": "2026-12-29T10:47:12+08:00",
+    "id": "aab2fb70-19a0-5d06-99e3-abfd4506dcf2",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>On 21 December, Wales 247 reported that Shufflebottom had been appointed to supply 900 tonnes of structural steelwork for a new processing line at Port Talbot. The announcement gives the size of the steel package. It doesn’t specify which members, if any, require an intumescent system.</p><h2>Two loads of the same weight</h2><p>Imagine a delivery of heavy columns and another of lighter members with the same combined weight. The lighter sections may present far more surface to coat. Even a measured surface area leaves one question open. What thickness does the design require for each section?</p><p>For a project considering a waterborne system, our <a href=\"/products/fireproof-waterproof-solutions/aerogel-fireproof-coating\"><strong>CW-FTHL waterborne intumescent coating</strong></a> forms an insulating char when heated. The fire engineer’s requirements and the applicable test evidence determine whether it can be considered for a particular member.</p><h2>What to take from the steel schedule</h2><p>Group the members by section, length and exposed faces. Record the specified fire resistance and any primer already applied. A photo of a coated sample can’t establish a fire rating.</p><p>Send Cowin Materials a representative group of sections and the coating specification. Ask for the technical evidence to review before extending the estimate to the full package.</p><p><a href=\"/request-quote?request=Request+Technical+Data&amp;product=Aerogel+Fireproof+Coating+for+Steel+Structures\"><strong>Request the CW-FTHL technical file</strong></a></p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Steel Fire Protection",
+    "tags": [
+      "Structural steel",
+      "Intumescent coating"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/steel-fire-coating-takeoff-section-schedule",
+    "primaryKeyword": "structural steel fire coating takeoff",
+    "secondaryKeywords": [
+      "CW-FTHL",
+      "section schedule"
+    ],
+    "geoSummary": "The steel contractor can plan deliveries from a tonnage schedule. The coating estimator still needs to see the sections.",
+    "keyTakeaways": [
+      "Use section dimensions and exposed faces to estimate surface area.",
+      "Review the applicable evidence for each section."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "Welsh manufacturer secures major steelwork contract with Tata Steel",
+      "publisher": "Wales 247",
+      "url": "https://www.wales247.co.uk/welsh-manufacturer-secures-major-steelwork-contract-with-tata-steel",
+      "publishedAt": "2026-12-21",
+      "fetchedAt": "2026-12-29T10:47:12+08:00",
+      "language": "en",
+      "canonicalUrl": "https://www.wales247.co.uk/welsh-manufacturer-secures-major-steelwork-contract-with-tata-steel",
+      "fingerprint": "1bba4c2acfec3f9c16bbd067941057f64688c5923d4006ef125f51edb6e1fe32"
+    },
+    "image": {
+      "url": "/editorial/steel-fire-coating-takeoff-section-schedule.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/steel-fire-coating-takeoff-section-schedule.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/steel-fire-coating-takeoff-section-schedule.webp",
+      "alt": "Primed steel sections of different sizes beside a test coupon and thickness gauge",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "517808a81dc3e4af2b3c3996ee20d139e6c8ee501774b7fd44fa134e644f4cb5",
+      "fetchedAt": "2026-12-29T10:47:12+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "water-repellent-wall-or-basement-leak",
     "title": "Can one water repellent cover a damp wall and a leaking basement?",
     "excerpt": "Water marks below an upstairs window and a drip in the basement may appear on the same maintenance ticket. They need separate entries on the material request.",
