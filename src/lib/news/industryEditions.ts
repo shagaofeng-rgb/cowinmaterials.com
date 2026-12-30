@@ -2,6 +2,60 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "aerogel-coating-valve-elbow-maintenance",
+    "title": "Where should aerogel coating stop at a valve?",
+    "excerpt": "On a heating plant drawing, the line for insulation can run straight across a valve. On site, someone still has to reach the flange bolts.",
+    "seoTitle": "Where should aerogel coating stop at a valve?",
+    "seoDescription": "On a heating plant drawing, the line for insulation can run straight across a valve. On site, someone still has to reach the flange bolts.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-30T10:34:23+08:00",
+    "updatedAt": "2026-12-30T10:34:23+08:00",
+    "id": "bcdaef6a-6df9-5f8e-9b8d-893f064ceb31",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>In a dispatch dated 25 December and published online on 28 December, Xinhua reported that China’s market regulator had called for winter heating checks covering boilers, high-temperature and high-pressure pipework and valves.</p><h2>Trace the next maintenance job</h2><p>Before pricing an elbow next to a valve, ask the maintenance team to mark the joint they open and the parts they remove. A section that comes off every shutdown may call for a removable cover. Count that separately.</p><p>For a fixed bend with little room for conventional jacketing, we’d consider Cowin Materials’ <a href=\"/products/aerogel-slurries-coatings-paste/industrial-aerogel-insulation-coating\"><strong>industrial aerogel insulation coating</strong></a>. It can be sprayed or applied by trowel. The listed service range is −40 °C to 180 °C, so check the actual surface temperatures, including excursions, before choosing a grade.</p><h2>Mark one bend on the drawing</h2><p>Show the outside diameter, bend radius and where the insulation stops. Leave the access limits to the responsible plant engineer. If inspection has found a damaged joint, take it out of the coating estimate until the repair scope is settled.</p><p>Request the technical data for the proposed grade with the operating temperatures, substrate and existing finish. That gives us a basis for reviewing a trial area before you price the whole run.</p><p><a href=\"/request-quote?request=Request+Technical+Data&amp;product=Industrial+Aerogel+Insulation+Coating&amp;application=Industrial+Pipe+%26+Equipment+Insulation\"><strong>Request the coating data sheet</strong></a></p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Industrial Insulation",
+    "tags": [
+      "Pipe insulation",
+      "Aerogel coating"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/aerogel-coating-valve-elbow-maintenance",
+    "primaryKeyword": "aerogel insulation on pipe elbows",
+    "secondaryKeywords": [
+      "valve access",
+      "CW-AC"
+    ],
+    "geoSummary": "On a heating plant drawing, the line for insulation can run straight across a valve. On site, someone still has to reach the flange bolts.",
+    "keyTakeaways": [
+      "Keep maintenance joints accessible.",
+      "Confirm the grade against actual surface temperatures."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "市场监管总局部署冬季供暖锅炉安全保供工作",
+      "publisher": "Xinhua",
+      "url": "https://www.news.cn/government/20261228/599e2e56a2e84e23bf8edd4ff5b09858/c.html",
+      "publishedAt": "2026-12-28",
+      "fetchedAt": "2026-12-30T10:34:23+08:00",
+      "language": "zh-CN",
+      "canonicalUrl": "https://www.news.cn/government/20261228/599e2e56a2e84e23bf8edd4ff5b09858/c.html",
+      "fingerprint": "a2144239fb463721ebeb1a66a088634ec0ea5de368d278dd8c0cf317fa61412a"
+    },
+    "image": {
+      "url": "/editorial/aerogel-coating-valve-elbow-maintenance.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/aerogel-coating-valve-elbow-maintenance.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/aerogel-coating-valve-elbow-maintenance.webp",
+      "alt": "A coated pipe elbow beside an exposed valve handwheel and bolted flange in a heating plant",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "dfc8fcd4d10b2f021d640b89c64978733dd1e44b983c09268625c3214da142f5",
+      "fetchedAt": "2026-12-30T10:34:23+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "steel-fire-coating-takeoff-section-schedule",
     "title": "How much steel fire coating does a 900-tonne order need?",
     "excerpt": "The steel contractor can plan deliveries from a tonnage schedule. The coating estimator still needs to see the sections.",
