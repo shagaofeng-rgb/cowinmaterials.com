@@ -2,6 +2,60 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "battery-aerogel-pad-film-finished-thickness",
+    "title": "Does the battery pad thickness include the film?",
+    "excerpt": "A drawing leaves 2 mm between cells. One supplier quotes a 2 mm core. Another quotes a 2 mm finished pad. Will both fit?",
+    "seoTitle": "Does the battery pad thickness include the film?",
+    "seoDescription": "A drawing leaves 2 mm between cells. One supplier quotes a 2 mm core. Another quotes a 2 mm finished pad. Will both fit?",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2026-12-31T09:19:38+08:00",
+    "updatedAt": "2026-12-31T09:19:38+08:00",
+    "id": "59d84969-968a-5ca5-b08e-08747c2a2bc7",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>On 3 December 2026, Shanghai Metals Market reported a patent application for an aerogel encapsulation film that bonds to a silicone frame. The application concerns the interface at the edge of the pad. It doesn’t establish performance in a battery pack.</p><h2>Which thickness goes on the purchase order?</h2><p>For our <a href=\"/products/aerogel-blankets-felts-mats/battery-thermal-pads\"><strong>battery aerogel thermal barrier pads</strong></a>, the catalogue range is 0.3 to 5 mm depending on grade. At the sample stage we’d ask whether the drawing controls the centre, the perimeter or both. A framed edge can be the first part of the assembly to make contact.</p><p>In the hypothetical 2 mm gap, two 0.05 mm films added to a 2 mm core would bring the stack to 2.10 mm before adhesive or compression. Those are example dimensions. The proposed grade needs its own drawing and tolerances.</p><h2>What to ask for with the sample</h2><p>Record the measuring load and the position of each reading. If one supplier gives a free thickness and another measures under compression, the figures won’t tell you which part fits your assembly.</p><p>Request the grade data sheet with your available gap, edge profile, compression conditions and sample size. Identify any film or frame already included in the drawing so we can review the finished dimensions.</p><p><a href=\"/request-quote?request=Request+Technical+Data&amp;product=Battery+Aerogel+Thermal+Barrier+Pads&amp;application=EV+%26+ESS+Thermal+Barriers\"><strong>Request pad specifications</strong></a></p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Battery Thermal Barriers",
+    "tags": [
+      "Battery pads",
+      "Aerogel"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/battery-aerogel-pad-film-finished-thickness",
+    "primaryKeyword": "battery pad finished thickness",
+    "secondaryKeywords": [
+      "film thickness",
+      "CW-AT-G"
+    ],
+    "geoSummary": "A drawing leaves 2 mm between cells. One supplier quotes a 2 mm core. Another quotes a 2 mm finished pad. Will both fit?",
+    "keyTakeaways": [
+      "Distinguish core thickness from finished pad thickness.",
+      "Specify load and measurement points."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "莱尔科技布局电池气凝胶隔热封装膜",
+      "publisher": "Shanghai Metals Market",
+      "url": "https://news.smm.cn/live/detail/KD23KCMCKFT6HH4DOUVIW2RFUU64TEW5CROAYMA",
+      "publishedAt": "2026-12-03",
+      "fetchedAt": "2026-12-31T09:19:38+08:00",
+      "language": "zh-CN",
+      "canonicalUrl": "https://news.smm.cn/live/detail/KD23KCMCKFT6HH4DOUVIW2RFUU64TEW5CROAYMA",
+      "fingerprint": "e58d38e85570b539e7beb8ba78e93781576da26610db4da93539b380afcdb896"
+    },
+    "image": {
+      "url": "/editorial/battery-aerogel-pad-film-finished-thickness.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/battery-aerogel-pad-film-finished-thickness.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/battery-aerogel-pad-film-finished-thickness.webp",
+      "alt": "Thin barrier samples with different edge finishes beside prismatic cell mock-ups",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "dccd1f05e7208df901b66ede86962301fbf3c35d2f26a77296d9f1c7ebc7f798",
+      "fetchedAt": "2026-12-31T09:19:38+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "aerogel-coating-valve-elbow-maintenance",
     "title": "Where should aerogel coating stop at a valve?",
     "excerpt": "On a heating plant drawing, the line for insulation can run straight across a valve. On site, someone still has to reach the flange bolts.",
