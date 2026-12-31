@@ -5,6 +5,17 @@ export function proxy(request: NextRequest) {
     return NextResponse.rewrite(new URL("/api/webhook/send_article", request.url));
   }
 
+  const { pathname, searchParams } = request.nextUrl;
+  if (pathname === "/paged" || pathname.startsWith("/paged/")) {
+    return new NextResponse(null, { status: 404 });
+  }
+  if ((request.method === "GET" || request.method === "HEAD") &&
+      ["/products", "/news", "/blog"].includes(pathname) && searchParams.has("page")) {
+    const target = request.nextUrl.clone();
+    target.pathname = "/paged" + pathname;
+    return NextResponse.rewrite(target);
+  }
+
   if (request.nextUrl.pathname.startsWith("/admin")) {
     const requestHeaders = new Headers(request.headers);
     requestHeaders.set("x-pathname", request.nextUrl.pathname);
@@ -14,4 +25,4 @@ export function proxy(request: NextRequest) {
   return NextResponse.next();
 }
 
-export const config = { matcher: ["/", "/admin/:path*"] };
+export const config = { matcher: ["/", "/admin/:path*", "/products", "/news", "/blog", "/paged/:path*"] };

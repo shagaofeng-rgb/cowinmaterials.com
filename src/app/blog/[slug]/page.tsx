@@ -8,7 +8,10 @@ import { blogDisplayTitle } from "@/lib/editorial-titles";
 import { splitArticleSections } from "@/lib/article-sections";
 import { absoluteUrl, createPageMetadata } from "@/lib/seo";
 
-export const dynamic = "force-dynamic";
+// Render published articles on first access, without a full archive
+// rebuild for each new Git edition. Writes expire the relevant paths.
+export const revalidate = 1800;
+export function generateStaticParams() { return []; }
 
 type BlogDetailProps = { params: Promise<{ slug: string }> };
 
