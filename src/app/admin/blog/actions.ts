@@ -14,6 +14,8 @@ export async function updateBlogStatusAction(formData: FormData) {
   revalidatePath("/admin/blog");
   revalidatePath(`/admin/blog/${id}`);
   revalidatePath("/blog");
+  // Status changes only have the database id, including draft/withdraw.
+  revalidatePath("/blog/[slug]", "page");
   revalidatePath("/sitemap.xml");
 }
 
@@ -39,6 +41,7 @@ export async function saveBlogArticleAction(formData: FormData) {
     revalidatePath(`/admin/blog/${article.id}`);
     revalidatePath("/blog");
     revalidatePath(`/blog/${article.slug}`);
+    revalidatePath("/blog/[slug]", "page");
     revalidatePath("/sitemap.xml");
   } catch {
     redirect(`/admin/blog/${id}?error=save`);
