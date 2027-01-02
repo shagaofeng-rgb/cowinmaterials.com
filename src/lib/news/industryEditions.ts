@@ -2,6 +2,60 @@ import type { NewsArticle } from "./types";
 
 export const industryEditions: NewsArticle[] = [
   {
+    "slug": "aerogel-blanket-pipe-clearance-retrofit",
+    "title": "Will a 10 mm aerogel blanket fit behind the pipework?",
+    "excerpt": "With 12 mm between pipe and wall, a 10 mm blanket leaves just 2 mm at the tightest point. Check the finish and joint detail before ordering.",
+    "seoTitle": "Will a 10 mm aerogel blanket fit behind the pipework?",
+    "seoDescription": "With 12 mm between pipe and wall, a 10 mm blanket leaves just 2 mm at the tightest point. Check the finish and joint detail before ordering.",
+    "authorName": "Cowin Materials",
+    "publishedAt": "2027-01-02T10:02:40+08:00",
+    "updatedAt": "2027-01-02T10:02:40+08:00",
+    "id": "52cb6cda-25f3-5d95-bffc-65a9b07227cc",
+    "contentHtml": "<p><em>AI-generated illustration of a typical setting. The image does not depict the reported event or a specific product.</em></p><p>On 18 December 2026, Tower Hamlets Council described a completed refurbishment on Old Ford Road in London and a wider programme of surveys covering heating systems among other items. The completed job included loft insulation. For the heating survey, we’d add one measurement inside the cupboard.</p><h2>A ruler behind the pipe</h2><p>On a heating retrofit, measure from the bare pipe to the wall at the clips and bends as well as halfway along the run. The cupboard may have plenty of room at the front and almost none at the back.</p><p>Our <a href=\"/products/aerogel-blankets-felts-mats/aerogel-blanket-and-thermal-pads\"><strong>CW-AT-L aerogel blanket</strong></a> comes in 6 mm and 10 mm thicknesses. In the 12 mm example, a single 6 mm layer leaves 6 mm for other details at that point. The arithmetic covers clearance only. It doesn’t establish that the thinner option meets the heat loss target.</p><h2>Allow for the finished jacket</h2><p>The published service range for CW-AT-L is −200 °C to 125 °C. Check the actual design temperature first. Then allow for joints, the protective finish and any clearance needed to fit it without crushing the blanket.</p><p>Request the technical data with pipe outside diameter, minimum gap, temperature and the specified thermal performance. A section through the tightest clip is more useful here than the total length of the run.</p><p><a href=\"/request-quote?request=Request+Technical+Data&amp;product=Aerogel+Blanket+for+Industrial+Insulation\"><strong>Request CW-AT-L technical data</strong></a></p>",
+    "status": "published",
+    "indexable": true,
+    "language": "en",
+    "category": "Industrial Insulation",
+    "tags": [
+      "Pipe insulation",
+      "Aerogel"
+    ],
+    "canonicalUrl": "https://www.cowinmaterials.com/news/aerogel-blanket-pipe-clearance-retrofit",
+    "primaryKeyword": "aerogel blanket pipe clearance",
+    "secondaryKeywords": [
+      "pipe insulation",
+      "CW-AT-L"
+    ],
+    "geoSummary": "With 12 mm between pipe and wall, a 10 mm blanket leaves just 2 mm at the tightest point. Check the finish and joint detail before ordering.",
+    "keyTakeaways": [
+      "Measure the gap at the tightest clip.",
+      "Allow for jacket thickness and joints."
+    ],
+    "originType": "external_industry",
+    "source": {
+      "title": "Tower Hamlets accelerates investment in council homes with refurbishment programme and £609m improvement plan",
+      "publisher": "Tower Hamlets Council",
+      "url": "https://www.towerhamlets.gov.uk/News_events/2026/December/Tower-Hamlets-accelerates-investment-in-council-homes-with-refurbishment-programme-and-609m-improvement-plan.aspx",
+      "publishedAt": "2026-12-18",
+      "fetchedAt": "2027-01-02T10:02:40+08:00",
+      "language": "en",
+      "canonicalUrl": "https://www.towerhamlets.gov.uk/News_events/2026/December/Tower-Hamlets-accelerates-investment-in-council-homes-with-refurbishment-programme-and-609m-improvement-plan.aspx",
+      "fingerprint": "54e4460cbbfd5881243e348b56b6398c3cd5c209bd845ee0c6ec55f72fa98b94"
+    },
+    "image": {
+      "url": "/editorial/aerogel-blanket-pipe-clearance-retrofit.webp",
+      "sourceUrl": "https://www.cowinmaterials.com/editorial/aerogel-blanket-pipe-clearance-retrofit.webp",
+      "pageUrl": "https://www.cowinmaterials.com/editorial/aerogel-blanket-pipe-clearance-retrofit.webp",
+      "alt": "Slim insulation blanket around a pipe sample beside a narrow utility cupboard",
+      "width": 1440,
+      "height": 810,
+      "status": "verified",
+      "hash": "03e683894dbdf5669570c4f806c4493aa051c4814d245cbe6847629c43e089a2",
+      "fetchedAt": "2027-01-02T10:02:40+08:00"
+    },
+    "relatedProducts": []
+  },
+  {
     "slug": "battery-aerogel-pad-film-finished-thickness",
     "title": "Does the battery pad thickness include the film?",
     "excerpt": "A drawing leaves 2 mm between cells. One supplier quotes a 2 mm core. Another quotes a 2 mm finished pad. Will both fit?",
